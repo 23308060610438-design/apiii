@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Detalle{% endblock %}
+
+{% block content %}
+
+<h3>{{ food.description }}</h3>
+
+<table class="table table-striped mt-3">
+    <thead>
+        <tr>
+            <th>Componente</th>
+            <th>Valor</th>
+            <th>Unidad</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for nutrient in food.foodNutrients %}
+        <tr>
+            <td>{{ nutrient.nutrientName }}</td>
+            <td>{{ nutrient.value }}</td>
+            <td>{{ nutrient.unitName }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<a class="btn btn-secondary mt-3" href="/">Regresar</a>
+
+{% endblock %}

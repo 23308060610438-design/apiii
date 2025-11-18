@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Buscar alimento{% endblock %}
+
+{% block content %}
+
+<h3 class="text-center mb-4">Buscar alimento</h3>
+
+<form method="POST" class="d-flex justify-content-center">
+    <input 
+        type="text" 
+        name="query" 
+        class="form-control w-50 me-2" 
+        placeholder="Ejemplo: apple, rice, chicken"
+        required>
+
+    <button class="btn btn-primary">Buscar</button>
+</form>
+
+{% endblock %}
